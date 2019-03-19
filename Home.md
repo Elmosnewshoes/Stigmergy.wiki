@@ -10,9 +10,9 @@ The gui contains:
    - **Copy**: clone all settings of a previous simulation specified by the sim_id into the input fields.
    - **Run**: This runs a new simulation.
 - 2 simulation recording checkboxes.
-   - If recording is checked, all simulation steps are recorded to the database and the simulation is replay-able.
-   - If visualize is checked, right after the simulation is finished, the visualization is shown.
-   - (Currently not implemented) If neither is checked, only a live visualization is shown, no steps are logged to the database.
+   - If _recording_ is checked, all simulation steps are recorded to the database and the simulation is replay-able.
+   - If _visualize_ is checked, right after the simulation is finished, the visualization is shown.
+   - (Currently not implemented) If _neither_ is checked, only a live visualization is shown, no steps are logged to the database.
 - The simulation ID (**sim_id**) input textfield.
 
 ![Gui layout](https://raw.githubusercontent.com/Elmosnewshoes/Stigmergy/master/Wikimedia/gui_layout_buttons_annotated.png)
