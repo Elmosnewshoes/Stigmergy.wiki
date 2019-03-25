@@ -2,7 +2,7 @@
 ## [GUI](https://github.com/Elmosnewshoes/Stigmergy/wiki/GUI)
 ## [Simulation](https://github.com/Elmosnewshoes/Stigmergy/wiki/Simulation)
 ## Classes:
- - [Ant](https://github.com/Elmosnewshoes/Stigmergy/wiki/Simulation)
+ - [Ant](https://github.com/Elmosnewshoes/Stigmergy/wiki/Ant)
  - [Queen](https://github.com/Elmosnewshoes/Stigmergy/wiki/Simulation)
  - [Map](https://github.com/Elmosnewshoes/Stigmergy/wiki/Simulation)
  - [Domain](https://github.com/Elmosnewshoes/Stigmergy/wiki/Simulation)
